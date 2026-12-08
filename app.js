@@ -2,6 +2,18 @@ import { enterPage } from "./motion/entrance.js";
 
 // Preserve bookmarks from the previous single-page edition.
 const siteRoot = new URL("./", import.meta.url);
+// StarVow: keep both menus in sync, including nested news pages.
+const sponsorUrl = new URL("sponsor/", siteRoot);
+for (const nav of document.querySelectorAll(".wide-nav, .menu nav")) {
+  const entries = [...nav.querySelectorAll("a")];
+  if (entries.some(a => a.href === sponsorUrl.href || a.textContent.trim() === "贊助")) continue;
+  const link = document.createElement("a");
+  link.href = sponsorUrl.href;
+  link.textContent = "贊助";
+  const community = entries.find(a => a.textContent.trim() === "社群");
+  if (community) community.after(link);
+  else nav.append(link);
+}
 if(location.pathname === siteRoot.pathname || location.pathname === siteRoot.pathname + "index.html") {
   const routes={"#download":"/play/","#install":"/play/#install","#guide":"/play/#install","#features":"/features/","#community":"/community/","#news-list":"/news/"};
   if(routes[location.hash]) location.replace(new URL(routes[location.hash].slice(1), siteRoot));
