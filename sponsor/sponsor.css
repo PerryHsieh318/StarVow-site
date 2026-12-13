@@ -145,3 +145,13 @@
   .header-inner .brand {font-size:1.1rem}
   .header-inner .nav-play {font-size:.88rem;padding-inline:.5rem}
 }
+
+.sample-line{display:flex;align-items:center;justify-content:space-between;gap:.25rem .7rem;flex-wrap:wrap;margin-top:1.05rem;color:#c0cfeb;font-size:.9rem}
+.sample-line button{padding:.25rem 0;border:0;background:transparent;color:#ffdf9c;text-decoration:underline;text-underline-offset:.22em}
+.sample-line+.identity-fields{margin-top:.5rem}
+#receipt{margin:0 0 1.3rem;padding:1rem 1.2rem;border-radius:12px;background:#0a1633;border-left:3px solid #a4baff}
+.receipt-title{font-weight:700;color:#ffdc92}
+#receipt-text{white-space:pre-line;overflow-wrap:anywhere;margin:.3rem 0}
+.receipt-note{color:#bbcaeb;font-size:.9rem}
+.sponsor .review-actions .action{padding-inline:.4rem;letter-spacing:.02em}
+@media(max-width:390px){.sample-line{font-size:.875rem}.sponsor .review-actions{grid-template-columns:1fr}.review-actions .gold{grid-row:1}}
