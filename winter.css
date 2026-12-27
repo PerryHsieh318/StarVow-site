@@ -1,0 +1,102 @@
+/* January · keep the portrait, nameplate and actions independent of the landscape. */
+.brand img[data-choice=A]{
+  image-rendering:auto;border-radius:50%;aspect-ratio:1;object-fit:cover;
+  box-shadow:0 0 0 1px #ffe3a0,0 3px 5px #0b102a66
+}
+img[data-choice=D]{object-fit:contain;filter:drop-shadow(0 2px 1px #0b102a60)}
+.utility img[data-choice=D]{width:1.74em;height:1.74em;image-rendering:pixelated}
+.mast,.mast.stuck,.mast.open,.mast.elsewhere{
+  background:linear-gradient(180deg,#173362fa 0%,#0e2044fa 76%,#0b1f41fa);
+  border-bottom-color:#93d6fc90;
+  box-shadow:inset 0 -2px #091835,inset 0 -3px #7ac7ff45,0 2px 12px #05245555
+}
+.snow-toggle{
+  width:40px;height:42px;display:grid;place-items:center;flex:none;
+  color:#d6e7fa;position:relative;border-radius:50%
+}
+.snow-toggle .ico{width:1.48rem;height:1.48rem;stroke-width:1.62}
+.snow-toggle[aria-pressed=true]{color:#bcf6ff;filter:drop-shadow(0 0 6px #65cdfc9c)}
+.snow-toggle[aria-pressed=true] .snow-off{display:none}
+.snow-toggle:hover{color:#ffdf94}
+.snow-toggle + .audio-toggle{margin-left:clamp(-1rem,-1vw,-.2rem)}
+.snow-off{filter:drop-shadow(0 -2px #11264b);stroke-width:2.2}
+.hero{background:linear-gradient(#082159,#173977)}
+.winter-view,.blue-hour,.snowfall{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.winter-view{object-fit:cover;object-position:50% 46%}
+.blue-hour{
+  background:radial-gradient(ellipse 28% 52% at 25% 60%,#081638c9 0%,#081b4cb5 33%,#12245a54 68%,transparent 95%),
+             linear-gradient(0deg,#07194056,transparent 25%);
+}
+.mapstage:after{background:linear-gradient(transparent 85%,#07193d47)}
+.duo{filter:drop-shadow(0 3px 1px #0d164490) drop-shadow(-2px 0 9px #c1edff47)}
+.sky-platform{filter:drop-shadow(0 7px 6px #0a215cab)}
+.snowfall{z-index:1;user-select:none}
+.hero .intro:before{background:radial-gradient(closest-side,#05143a55,#10216e36 51%,transparent)}
+.intro h1 img{filter:drop-shadow(0 3px 0 #142453) drop-shadow(0 4px 8px #030c31c7) drop-shadow(0 0 17px #7adcff36)}
+.intro p,.hero-community,.roman{text-shadow:0 2px 2px #071638,0 0 7px #061438,0 0 18px #061438}
+.ribbon{
+  border-top-color:#b1efff;box-shadow:inset 0 3px #67bcff85,inset 0 -3px #081e44,0 3px #437cc577,0 -3px 12px #7fdfff69;
+  background:linear-gradient(180deg,#3971ad 0%,#204885 14%,#1a3769 53%,#142f5d 54%,#172e59 89%,#26477b)
+}
+.ribbon:before{height:2px;background:linear-gradient(90deg,#dafbff80,#fff,#7ac6efaa,#fff,#d7faff80)}
+.server dt{color:#daefff}
+.section-title>span{color:#a5e5ff}
+.section-title>span .ico{color:#ffdf9e}
+.section-title b{background:linear-gradient(90deg,transparent,#88d9ff)}
+.news{background:radial-gradient(ellipse 70% 48% at top,#193e70,transparent),linear-gradient(#102550,#0e1d3f)}
+.zone .section-title h2{color:#f3fcff;text-shadow:0 .1em #091532,0 0 .65em #78ceff68}
+.sponsor{
+  background:linear-gradient(110deg,#081836b8,#09214a63 60%,#0b1d4247),url('assets/winter.webp') center center/cover;
+  box-shadow:inset 0 -90px 155px #071734ad
+}
+.sponsor:after,.sponsor:before{display:none}
+.sponsor .sponsor-inner{z-index:2}
+.sponsor .snowfall{opacity:.67;max-height:100svh}
+@media(min-width:971px) and (max-width:1220px){
+  .mast-inner{gap:.8rem;width:94%}
+  .main-nav{gap:1.7vw}
+  .mast-actions{gap:.4rem}
+  .mast .utility{padding-inline:.75rem}
+  .snow-toggle + .audio-toggle{margin-left:-.4rem}
+}
+@media(min-width:761px) and (max-width:1040px){
+ .winter-view{object-position:48% center}
+ .blue-hour{background:radial-gradient(ellipse 33% 67% at 23% 57%,#081638d9,#081b4c9c 44%,transparent 93%)}
+}
+@media(max-width:760px){
+  .mapstage{aspect-ratio:1.2;max-height:465px}
+  .winter-view{object-position:78% center}
+  .blue-hour{background:linear-gradient(180deg,transparent 58%,#07173680 87%,#0b2149)}
+  .mapstage:after{background:linear-gradient(transparent 78%,#0b2149)}
+  .hero{background:linear-gradient(#0b2149 63%,#132f60 90%,#194277);padding-bottom:1.45rem}
+  .hero:before{content:"";position:absolute;inset:auto 0 0;height:122px;
+    background:url('assets/winter.webp') center bottom/auto 570px no-repeat;
+    mask-image:linear-gradient(transparent,#000 100%);opacity:.36}
+  .hero:after{content:"";position:absolute;inset:auto 0 0;height:270px;
+    background:radial-gradient(ellipse 65% 60% at 50% 58%,#375dbf44,transparent);
+    pointer-events:none}
+  .hero .duo{height:91.5%;width:auto;bottom:0;right:-4.5%}
+  .hero .intro{margin:-3vw auto 0}
+  .hero .intro:before{display:block;inset:-20% -16%;background:radial-gradient(closest-side,#071639d6,#0b205290 50%,transparent)}
+  .mast-actions{gap:.21rem}
+  .snow-toggle{width:37px}
+  .snow-toggle .ico{width:1.29rem;height:1.29rem}
+  .mast .utility{gap:.28em;padding-inline:.68em}
+  .sponsor{background-position:52% top;background-size:auto,auto 820px;background-repeat:no-repeat;background-color:#0e244a}
+  .sponsor:after{display:block;z-index:-1;background:linear-gradient(transparent 23rem,#0e244a 51rem);opacity:1}
+}
+@media(max-width:385px){
+ .mast-inner{width:95%;gap:.1rem}
+ .mast-actions{gap:.06rem}
+ .mast .utility{padding-inline:.65em}
+ .brand span{font-size:1.26rem}
+}
+@media(max-width:355px){
+ .mast .utility .ico,.mast .utility img{display:none}
+ .mast .utility{padding-inline:.6em}
+ .mast .brand span{font-size:1.13rem}
+ .snow-toggle,.audio-toggle,.menu-toggle{width:34px}
+}
+@media(max-width:970px){
+ .snow-toggle + .audio-toggle{margin-left:0}
+}

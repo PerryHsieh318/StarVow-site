@@ -1,20 +1,55 @@
 <!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>星維谷贊助禮包｜星維谷</title><meta name="description" content="選擇贊助方案並核對角色資料。測試版，請使用假資料。"><meta name="theme-color" content="#0c1732">
-<link rel="canonical" href="https://starvow.online/sponsor/"><meta property="og:title" content="星維谷贊助禮包｜星維谷"><meta property="og:description" content="選擇贊助方案並核對角色資料。測試版，請使用假資料。"><meta property="og:image" content="https://starvow.online/assets/scene/landscape.webp">
-<link rel="icon" href="../assets/hero/maple-medal.webp"><link rel="stylesheet" href="../styles.css"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="form-action https://svlab.cc/starvow-test/start; connect-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'"><link rel="stylesheet" href="./sponsor.css"><script type="module" src="./checkout.js"></script>
-</head><body><a class="skip" href="#main">跳至主要內容</a>
-<header class="site-header"><div class="header-inner"><a class="brand" href="../" aria-label="星維谷首頁"><img src="../assets/hero/maple-medal.webp" width="45" height="45" alt=""><span>星維谷</span></a>
-<nav class="wide-nav" aria-label="主選單"><a href="../">首頁</a><a href="../news/">最新消息</a><a href="../features/">遊戲特色</a><a href="../community/">社群</a><a href="./" aria-current="page">贊助</a></nav>
-<a class="nav-play" href="../play/"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="m16 7-2.7 6.3L7 17l3.5-7Z" fill="currentColor"/></svg> 開始遊玩</a>
-<details class="menu"><summary aria-label="網站選單"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><nav aria-label="行動版主選單"><a href="../">首頁</a><a href="../news/">最新消息</a><a href="../features/">遊戲特色</a><a href="../community/">社群</a><a href="./" aria-current="page">贊助</a><a href="../play/">開始遊玩</a><a href="../disclaimer/">免責聲明</a></nav></details>
-</div></header><main id="main" tabindex="-1"><section class="sponsor" aria-labelledby="sponsor-title">
+<link rel="canonical" href="https://starvow.online/sponsor/"><meta property="og:type" content="website"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="星維谷 StarVow"><meta property="og:url" content="https://starvow.online/sponsor/"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="星維谷贊助禮包｜星維谷"><meta property="og:description" content="選擇贊助方案並核對角色資料。測試版，請使用假資料。"><meta property="og:image" content="https://starvow.online/assets/wz/adventurers.webp">
+<link rel="icon" href="../assets/scarf-cat.webp"><link rel="stylesheet" href="../styles.css"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="form-action https://svlab.cc/starvow-test/start; connect-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'"><link rel="stylesheet" href="./sponsor.css"><script defer src="../navigation.js"></script><script type="module" src="./checkout.js"></script>
+ <link rel="stylesheet" href="../game.css">
+ <link rel="stylesheet" href="../starlight.css">
+ <link rel="stylesheet" href="../winter.css">
+ <script defer src="../snow.js"></script>
+ <script type="module" src="./rewards.js"></script>
+</head><body class="donation">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C13.6 9.6 14.4 10.4 23.5 12 14.4 13.6 13.6 14.4 12 23.5 10.4 14.4 9.6 13.6.5 12 9.6 10.4 10.4 9.6 12 .5Z"/></symbol>
+<symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M19.6 5.1a18 18 0 0 0-4.4-1.4l-.6 1.2a15 15 0 0 0-5.2 0l-.6-1.2C7.2 4 5.7 4.5 4.4 5.1 1.7 9.1 1 13.1 1.3 17a17 17 0 0 0 5.4 2.8l1.1-1.8-1.7-.8.4-.3a13.5 13.5 0 0 0 11 0l.4.3-1.7.8 1.1 1.8a17 17 0 0 0 5.4-2.8c.4-4.5-.7-8.4-3.1-11.9ZM8.4 14.8c-1 0-1.8-1-1.8-2.2s.8-2.2 1.8-2.2 1.8 1 1.8 2.2-.8 2.2-1.8 2.2Zm7.2 0c-1 0-1.8-1-1.8-2.2s.8-2.2 1.8-2.2 1.8 1 1.8 2.2-.8 2.2-1.8 2.2Z"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="4.5" rx="1"/><path d="M4.5 12.5V21h15v-8.5M12 8v13M12 8c-9 0-7-6-4.5-5.5C10 2.5 11 5 12 8Zm0 0c9 0 7-6 4.5-5.5C14 2.5 13 5 12 8Z"/></symbol>
+<symbol id="i-silent" viewBox="0 0 24 24"><path d="M11.5 4 6 9H3v6h3l5.5 5ZM16 9.5l5 5m0-5-5 5"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M11.5 4 6 9H3v6h3l5.5 5ZM15 8a6 6 0 0 1 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path stroke-width="2" d="M12 3v12m-5-5 5 5 5-5M3.5 15.5V19c0 1 .7 1.5 1.5 1.5h14c.8 0 1.5-.5 1.5-1.5v-3.5"/></symbol>
+<symbol id="i-burger" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</svg><a class="skip" href="#main">跳至主要內容</a>
+<header class="mast elsewhere">
+ <div class="mast-inner"><a class="brand" href="../" aria-label="星維谷 StarVow 首頁"><img data-choice="A" width="48" height="48" src="../assets/scarf-cat.webp" alt=""><span>StarVow</span></a>
+ <nav class="main-nav" id="main-nav" aria-label="主要選單">
+ <a href="../#home">首頁</a>
+ <a href="../#news">最新消息</a>
+ <a href="../#features">遊戲特色</a>
+ <a href="../#classes">職業介紹</a>
+ <a href="https://starvow.pages.dev/#/room" target="_blank" rel="noopener noreferrer" aria-label="造型間（另開分頁）">造型間</a>
+ <a href="../#guide">新手指南</a>
+ <a class="mobile-discord" href="https://discord.gg/t7H8dwNKzw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24"><use href="#i-discord"/></svg>加入 Discord</a>
+ </nav>
+ <div class="mast-actions">
+ <button class="snow-toggle" type="button" aria-label="動態飄雪" title="暫停飄雪" aria-pressed="true" hidden>
+  <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 1.5v21M9 4l3 2.6L15 4M9 20l3-2.6 3 2.6M2.9 6.75l18.2 10.5M3.5 10.6l3.8-1.3-.65-3.78m10.7 12.96-.65-3.78 3.8-1.3M2.9 17.25l18.2-10.5M6.65 18.48l.65-3.78-3.8-1.3m17-2.8-3.8-1.3.65-3.78"/><path class="snow-off" d="M2 2l20 20"/></svg>
+ </button>
+ <button class="audio-toggle" type="button" aria-label="背景音樂" aria-pressed="false" title="播放背景音樂"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24"><use href="#i-silent"/></svg><svg aria-hidden="true" class="ico " viewBox="0 0 24 24"><use href="#i-sound"/></svg></button>
+ <audio preload="none" src="../assets/nocturne.mp3" loop></audio>
+ <a href="../#download" class="utility"><img data-choice="D" width="25" height="25" src="../assets/wz/scroll.webp" alt="">遊戲下載</a>
+ <button type="button" class="menu-toggle" aria-label="主選單" aria-controls="main-nav" aria-expanded="false"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24"><use href="#i-burger"/></svg><svg aria-hidden="true" class="ico " viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+ </div></div>
+</header>
+<main id="main" tabindex="-1"><section class="sponsor" aria-labelledby="sponsor-title">
+  <canvas class="snowfall" aria-hidden="true"></canvas>
   <div class="sponsor-inner">
     <div class="sponsor-copy">
       <div class="sponsor-intro">
         <p class="trial"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7l-6 9q-.9 2 1.5 2h13q2.4 0 1.5-2l-6-9V3M8 14h8"/></svg>測試版，請使用假資料</p>
         <h1 id="sponsor-title">星維谷贊助禮包<svg aria-hidden="true" viewBox="0 0 40 42"><path d="M16 8 Q18 23 31 25 Q18 26 16 42 Q14 26 1 25 Q14 23 16 8M32 0 Q33 7 40 8 Q33 9 32 17 Q31 9 24 8 Q31 7 32 0"/></svg></h1>
-        <p class="intro-description">禮包內含遊戲點數與虛寶。測試期間不扣款、不發獎。</p>
+        <p class="intro-description">目前僅供測試，不扣款、不發獎。</p>
+        <a class="reward-jump" href="#rewards">查看贊助說明與各級禮包 <span aria-hidden="true">↓</span></a>
       </div>
       <div class="sponsor-panel">
         <noscript>請啟用 JavaScript 才能使用模擬流程。</noscript>
@@ -59,6 +94,7 @@
           <p id="step-message"></p>
           <dl class="review-list">
             <div><dt>贊助金額</dt><dd id="review-amount"></dd></div>
+            <div><dt>禮包內容</dt><dd id="reward-review"></dd></div>
             <div><dt>遊戲帳號</dt><dd id="review-account" dir="auto"></dd></div>
             <div><dt>角色 ID</dt><dd id="review-character" dir="auto"></dd></div>
           </dl>
@@ -74,10 +110,28 @@
         </section>
       </div>
     </div>
-    <picture class="gift-art" aria-hidden="true">
-      <source media="(max-width: 760px)" srcset="./gift-mage-small.webp">
-      <img src="./gift-mage.webp" width="1254" height="1254" alt="" fetchpriority="high">
-    </picture>
+    <section class="rewards" id="rewards" aria-labelledby="rewards-heading" tabindex="-1">
+     <header class="reward-header">
+      <div><h2 id="rewards-heading">贊助說明</h2>
+      <p>各級禮包的點數與道具</p></div>
+      <div class="gift-art" aria-hidden="true"><img class="gift-spark" src="../assets/wz/spark.webp" width="66" height="68" alt="" loading="lazy"><img class="gift-light" src="../assets/wz/crystal.webp" width="130" height="128" alt="" loading="lazy"><img class="gift-box" src="../assets/wz/cache.webp" width="255" height="94" alt="" loading="lazy"><img class="gift-friend" src="../assets/wz/friend.webp" width="71" height="97" alt="" loading="lazy"><img class="gift-supply" src="../assets/wz/potion.webp" width="65" height="47" alt="" loading="lazy"></div>
+     </header>
+     <div class="reward-sheet">
+      <table><caption class="sr">各贊助金額對應的點數與道具數量</caption>
+       <thead><tr><th scope="col">金額（NT$）</th><th scope="col">點數</th><th scope="col">道具與數量</th></tr></thead>
+       <tbody id="reward-list"></tbody>
+      </table>
+      <p id="reward-status">禮包內容待公布。</p>
+     </div>
+     <a href="#checkout" class="back-to-form">回到贊助表單 ↑</a>
+    </section>
   </div>
 </section>
-</main><footer><div class="footer-inner"><a class="brand" href="../" aria-label="星維谷首頁"><img src="../assets/hero/maple-medal.webp" width="45" height="45" alt=""><span>星維谷</span></a><p>非官方玩家社群伺服器</p><a href="https://discord.gg/t7H8dwNKzw" target="_blank" rel="noopener noreferrer">Discord 社群</a><a href="../disclaimer/">免責聲明</a></div></footer></body></html>
+</main>
+<footer><div class="wrap foot">
+  <a class="brand" href="../" aria-label="星維谷 StarVow 首頁"><img data-choice="A" width="48" height="48" src="../assets/scarf-cat.webp" alt=""><span>StarVow</span></a>
+  <div class="foot-links"><a href="../#wardrobe">造型指南</a><a href="https://starvow.pages.dev/#/room" target="_blank" rel="noopener noreferrer">造型間</a><a href="https://discord.gg/t7H8dwNKzw" target="_blank" rel="noopener noreferrer">Discord 社群</a><a href="../#download">遊戲下載</a><a href="../#disclaimer">免責聲明</a><a href="../">返回首頁</a></div>
+  <p>© StarVow 星維谷　非官方玩家社群伺服器</p>
+ </div></footer>
+ <div class="feedback" role="status" hidden></div>
+</body></html>

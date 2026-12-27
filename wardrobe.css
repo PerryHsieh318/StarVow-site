@@ -1,0 +1,30 @@
+.fitting{isolation:isolate;background:radial-gradient(ellipse 44% 78% at 30% 54%,#34305b94,transparent),linear-gradient(#0b1126,#111430 55%,#0a0f23);padding-bottom:clamp(36px,4vw,72px)}
+.fitting-inner{display:grid;grid-template-columns:45% 48%;gap:7%;max-width:1100px;align-items:center}
+.fitting-art{position:relative;isolation:isolate;aspect-ratio:1/1;width:100%}
+.night-arch{position:absolute;inset:1% 12% 4%;z-index:-2;overflow:hidden;border-radius:50% 50% 8px 8px/42% 42% 8px 8px;border:1px solid #e2c99193;outline:1px solid #dcb77355;outline-offset:8px;mask-image:linear-gradient(black 68%,transparent)}
+.night-arch img{width:100%;height:100%;object-fit:cover;object-position:15% 50%;opacity:.65}
+.fitting-art:before{content:"";position:absolute;inset:10% 0 0;background:radial-gradient(closest-side,#968ff47a,transparent);z-index:-1}
+.fitting-art .portrait{position:absolute;inset:7% 1% 0;width:98%;height:93%;object-fit:contain;filter:drop-shadow(0 15px 20px #080d2582)}
+.twinkle{position:absolute;color:#ffdb90;text-shadow:0 0 14px #d89548;font-size:2.1rem}
+.twinkle.t1{top:17%;left:13%}.twinkle.t2{right:10%;top:26%;font-size:2.8rem}.twinkle.t3{left:9%;bottom:19%;font-size:1.35rem}
+.eyebrow{font: .9rem/1.5 var(--latin);letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+.fitting-copy h2{font:700 clamp(2rem,2.8vw,2.75rem)/1.5 var(--display);letter-spacing:.11em;margin:.17em 0 .35em}
+.fitting-copy p{color:var(--text);line-height:1.85;letter-spacing:.025em}
+.room-choices{display:flex;border-bottom:1px solid var(--line);margin:1rem 0;gap:clamp(1rem,2.5vw,3rem)}
+.room-choices button{color:#bdc2e7;padding:.68rem .1rem;letter-spacing:.045em;border-bottom:2px solid transparent}
+.room-choices button:is([aria-pressed=true],:hover){color:var(--gold);border-color:var(--gold)}
+.room-help{min-height:7.4rem}
+.room-help .game-path{font-size:.93rem;color:var(--gold);margin-top:.5rem}
+.game-path span{margin-left:.6rem;color:#f4f1ff}
+.fitting .action{padding-inline:1.65em;min-height:50px;font-size:1rem}
+.fitting .action span[aria-hidden]{font-size:1.25rem}
+@media(max-width:970px){.fitting-inner{grid-template-columns:40% 55%;gap:5%}.room-help{min-height:8.3rem}}
+@media(max-width:760px){
+ .fitting-inner{display:flex;flex-direction:column;max-width:470px;gap:1rem}
+ .fitting-art{width:min(76%,285px)}.fitting-copy{width:100%;text-align:center}
+ .fitting-copy h2{font-size:1.81rem}.fitting-copy>p,.room-help{text-align:left}
+ .room-choices{justify-content:space-around;gap:.3rem}.room-choices button{font-size:.96rem}
+ .room-help{min-height:0;margin-bottom:1.35rem}
+ .game-path span{display:block;margin-left:0}
+ .fitting .action{width:100%}
+}
