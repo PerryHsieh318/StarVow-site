@@ -8,7 +8,7 @@
   background:
     linear-gradient(0deg,#050e24ed 0%,#08153455 25%,transparent 67%),
     linear-gradient(90deg,#070f29b8 1%,#08173973 44%,#16275b22 82%),
-    url("../assets/scene/landscape.webp") center 48%/cover;
+    url("../assets/wz/tide.webp") center 48%/cover;
 }
 .sponsor-inner {
   width:min(87%,1230px);
@@ -85,10 +85,6 @@
 .hint {gap:.42rem;align-items:flex-start;color:#c0cfeb;line-height:1.6;font-size:.9rem;margin:.93rem 0 1.4rem;letter-spacing:.015em}
 .hint .icon {margin-top:.22em}
 .sponsor .action {min-height:54px;width:100%;font-size:1.1rem;border-radius:10px;letter-spacing:.08em;transition:filter .2s,transform .2s}
-.sponsor .gold {
-  color:#362117;background:linear-gradient(170deg,#fff1c0,#ffce69 72%,#f3b641);
-  border:2px solid #ffedb6;box-shadow:0 4px 0 #946129,0 8px 20px #070e2555;
-}
 .sponsor .action:hover {filter:brightness(1.06);transform:translateY(-1px)}
 .sponsor .action:active {transform:translateY(2px)}
 .sponsor .action:disabled {cursor:wait;opacity:.7}
@@ -108,7 +104,7 @@
   .sponsor input,.sponsor select {padding-left:2.32rem}
 }
 @media (max-width:760px) {
-  .sponsor {min-height:calc(100svh - 59px);background-image:linear-gradient(0deg,#08132ef5 0%,#08153465 52%,#070e2b3d 100%),url("../assets/scene/landscape-small.webp");background-position:60% top}
+  .sponsor {min-height:calc(100svh - 59px);background-image:linear-gradient(0deg,#08132ef5 0%,#08153465 52%,#070e2b3d 100%),url("../assets/wz/tide.webp");background-position:60% top}
   .sponsor-inner {display:block;width:min(91%,530px);padding:2.1rem 0 2.55rem}
   .sponsor-intro {position:relative;min-height:clamp(112px,29vw,165px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
   .trial {font-size:.84rem;letter-spacing:0}
@@ -135,15 +131,6 @@
   .amount-label {align-items:flex-start;gap:.2rem;flex-direction:column}
   .gift-art {top:1.9rem}
   .intro-description {font-size:.91rem}
-}
-
-.sponsor .action::after {content:"✦" / ""}
-
-.brand {color:#f5e8ce}
-@media (max-width:360px) {
-  .header-inner {gap:.35rem}
-  .header-inner .brand {font-size:1.1rem}
-  .header-inner .nav-play {font-size:.88rem;padding-inline:.5rem}
 }
 
 .sample-line{display:flex;align-items:center;justify-content:space-between;gap:.25rem .7rem;flex-wrap:wrap;margin-top:1.05rem;color:#c0cfeb;font-size:.9rem}

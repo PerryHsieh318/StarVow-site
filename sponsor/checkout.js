@@ -115,14 +115,3 @@ window.addEventListener('pageshow', event => { if (event.persisted) reset(); });
 reset();
 form.querySelector('[type="submit"]').disabled = false;
 
-// Standalone menu
-const menu=document.querySelector(".menu");
-function closeMenu(focus=false) {
-  if(!menu.open) return;
-  menu.open=false;
-  if(focus) menu.querySelector("summary").focus();
-}
-document.addEventListener("keydown",event=>{if(event.key==="Escape") closeMenu(true)});
-document.addEventListener("click",event=>{if(!menu.contains(event.target)) closeMenu()});
-matchMedia("(min-width:761px)").addEventListener("change",()=>closeMenu());
-
